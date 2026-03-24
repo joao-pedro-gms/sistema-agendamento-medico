@@ -1,0 +1,36 @@
+/* =============================================================================
+   ListaConsultas.css — Estilos da seção de lista de consultas
+   ============================================================================= */
+
+/* Seção principal */
+.lista-section {
+  padding: 1.5rem;
+  background-color: #fff;
+}
+
+/* Cabeçalho: título + total */
+.lista-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.lista-titulo {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #212529;
+  margin: 0 0 0.2rem;
+}
+
+/* Container dos botões de filtro */
+.lista-filtros {
+  margin-bottom: 1.25rem;
+  overflow-x: auto;    /* permite rolar horizontalmente se não couber */
+  padding-bottom: 0.25rem;
+}
+
+/* Área de cards */
+.lista-cards {
+  /* Nenhum estilo extra necessário — os cards Bootstrap cuidam de si mesmos */
+}

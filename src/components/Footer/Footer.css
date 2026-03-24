@@ -1,0 +1,54 @@
+/* =============================================================================
+   Footer.css — Estilos do rodapé
+   ============================================================================= */
+
+.footer {
+  background-color: #212529;  /* fundo escuro */
+  color: #adb5bd;             /* texto cinza claro */
+  padding: 1.5rem;
+  margin-top: auto;           /* empurra o footer para o fim da página */
+}
+
+/* Remove o estilo itálico padrão do <address> */
+.footer-address {
+  font-style: normal;
+  margin: 0;
+}
+
+/* Centraliza o bloco de informações */
+.footer-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.footer-icon {
+  font-size: 2rem;
+  opacity: 0.8;
+}
+
+/* Remove margens padrão de todos os <p> dentro do footer */
+.footer-text p {
+  margin: 0.15rem 0;
+}
+
+/* Nome do aluno em destaque */
+.footer-nome {
+  color: #f8f9fa;
+  font-size: 0.95rem;
+}
+
+/* Nome do projeto */
+.footer-projeto {
+  font-size: 0.85rem;
+  color: #ced4da;
+}
+
+/* Linha da disciplina */
+.footer-disciplina {
+  font-size: 0.8rem;
+  color: #6c757d;
+}
